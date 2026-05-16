@@ -2,11 +2,11 @@
 
 A personal workspace for experimenting with Claude Code.
 
-## Whats Inside
+## What's Inside
 
 This folder is used to test Claude Code features like file edits, git workflows, and pull requests.
 
-## Geting Started
+## Getting Started
 
 1. Open this folder in your terminal
 2. Run `claude` to start a session
